@@ -1,0 +1,6 @@
+{
+  "name": "Kronix Hub",
+  "description": "Painel completo de controle de clientes ativos, cronograma de publicações semanais, agendamento de gravações, controle financeiro com emissão de recibos e assistente virtual integrado com o Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
